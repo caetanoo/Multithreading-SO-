@@ -1,0 +1,53 @@
+# Executáveis
+filtro_cinza
+*.exe
+*.out
+
+# Arquivos de objeto e compilação
+*.o
+*.a
+*.so
+*.dylib
+
+# Arquivos de resultado/saída
+resultado*.jpg
+teste_saida.jpg
+*_cinza.jpg
+
+# Arquivos de benchmark e análise
+resultados_benchmark.csv
+resumo_estatistico.csv
+*.png
+*.svg
+
+# Documentação gerada (manter apenas README.md)
+ANALISE_*.md
+CHECKLIST_*.md
+COMPARACAO_*.md
+EXPLICACAO_*.md
+GUIA_*.md
+INDEX_*.md
+PROXIMOS_*.md
+README_FILTRO_C.md
+RELATORIO_*.md
+RESUMO_*.md
+
+# Scripts de análise (manter apenas essenciais)
+analisar_resultados.py
+gerar_graficos.py
+gerar_graficos_benchmark.py
+
+# Arquivos de configuração do Claude
+.claude/
+
+# MacOS
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+env/
